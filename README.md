@@ -179,15 +179,6 @@ My goal is to build reliable, scalable, and intelligent applications that solve 
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Hemanth1845&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph"/>
-
-</div>
-
----
 
 ## 🧠 Problem Solving
 
